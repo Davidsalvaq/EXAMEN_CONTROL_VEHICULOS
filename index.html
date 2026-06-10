@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Control de Vehículos</title>
+</head>
+<body>
+
+<h1>Control de Vehículos</h1>
+
+<h2 id="form-titulo">Registrar Vehículo</h2>
+
+<label>Código</label><br>
+<input id="codigo" type="text" placeholder="VH-001"><br><br>
+
+<label>Marca</label><br>
+<input id="marca" type="text" placeholder="Toyota"><br><br>
+
+<label>Modelo</label><br>
+<input id="modelo" type="text" placeholder="Corolla"><br><br>
+
+<label>Año</label><br>
+<input id="anio" type="number" placeholder="2023"><br><br>
+
+<label>Precio (L.)</label><br>
+<input id="precio" type="number" placeholder="350000"><br><br>
+
+<div id="error" style="color:red; display:none;"></div>
+
+<button id="btn-guardar" onclick="guardar()">Guardar</button>
+<button id="btn-cancelar" style="display:none;" onclick="cancelar()">Cancelar</button>
+
+<hr>
+
+<p>Vehículos registrados: <strong id="total-vehiculos">0</strong></p>
+<p>Valor total del inventario: <strong id="valor-total">L. 0.00</strong></p>
+
+<hr>
+
+<h2>Inventario</h2>
+<table border="1" id="tabla" cellpadding="6" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Código</th>
+      <th>Marca</th>
+      <th>Modelo</th>
+      <th>Año</th>
+      <th>Precio</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody id="tbody"></tbody>
+</table>
+<p id="vacia">No hay vehículos registrados.</p>
+
+<script src="renderer.js"></script>
+</body>
+</html>
