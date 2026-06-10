@@ -4,55 +4,87 @@
   <meta charset="UTF-8">
   <title>Control de Vehículos</title>
 </head>
-<body>
+<body bgcolor="#f5f5f5">
 
-<h1>Control de Vehículos</h1>
+<center>
+<h1>Sistema de Control de Vehículos</h1>
+<p>Distribuidora de Vehículos &mdash; Inventario</p>
+<hr width="80%">
+</center>
 
+<br>
+
+<center>
 <h2 id="form-titulo">Registrar Vehículo</h2>
 
-<label>Código</label><br>
-<input id="codigo" type="text" placeholder="VH-001"><br><br>
+<table cellpadding="8">
+  <tr>
+    <td><b>Código:</b></td>
+    <td><input id="codigo" type="text" placeholder="VH-001" size="20"></td>
+  </tr>
+  <tr>
+    <td><b>Marca:</b></td>
+    <td><input id="marca" type="text" placeholder="Toyota" size="20"></td>
+  </tr>
+  <tr>
+    <td><b>Modelo:</b></td>
+    <td><input id="modelo" type="text" placeholder="Corolla" size="20"></td>
+  </tr>
+  <tr>
+    <td><b>Año:</b></td>
+    <td><input id="anio" type="number" placeholder="2023" size="20"></td>
+  </tr>
+  <tr>
+    <td><b>Precio (L.):</b></td>
+    <td><input id="precio" type="number" placeholder="350000" size="20"></td>
+  </tr>
+</table>
 
-<label>Marca</label><br>
-<input id="marca" type="text" placeholder="Toyota"><br><br>
-
-<label>Modelo</label><br>
-<input id="modelo" type="text" placeholder="Corolla"><br><br>
-
-<label>Año</label><br>
-<input id="anio" type="number" placeholder="2023"><br><br>
-
-<label>Precio (L.)</label><br>
-<input id="precio" type="number" placeholder="350000"><br><br>
-
-<div id="error" style="color:red; display:none;"></div>
+<br>
+<p id="error" style="color:red; display:none;"></p>
 
 <button id="btn-guardar" onclick="guardar()">Guardar</button>
+&nbsp;
 <button id="btn-cancelar" style="display:none;" onclick="cancelar()">Cancelar</button>
+</center>
 
-<hr>
+<br>
+<hr width="80%">
 
-<p>Vehículos registrados: <strong id="total-vehiculos">0</strong></p>
-<p>Valor total del inventario: <strong id="valor-total">L. 0.00</strong></p>
+<center>
+<table cellpadding="10" cellspacing="6" border="1" width="50%" bgcolor="#ffffff">
+  <tr bgcolor="#1a1a2e">
+    <td><font color="white"><b>Vehiculos registrados</b></font></td>
+    <td><font color="white"><b id="total-vehiculos">0</b></font></td>
+  </tr>
+  <tr>
+    <td><b>Valor total del inventario</b></td>
+    <td><b id="valor-total">L. 0.00</b></td>
+  </tr>
+</table>
+</center>
 
-<hr>
+<br>
+<hr width="80%">
 
+<center>
 <h2>Inventario</h2>
-<table border="1" id="tabla" cellpadding="6" cellspacing="0">
-  <thead>
+<table id="tabla" border="1" cellpadding="8" cellspacing="0" width="85%" bgcolor="#ffffff">
+  <thead bgcolor="#1a1a2e">
     <tr>
-      <th>Código</th>
-      <th>Marca</th>
-      <th>Modelo</th>
-      <th>Año</th>
-      <th>Precio</th>
-      <th>Acciones</th>
+      <th><font color="white">Codigo</font></th>
+      <th><font color="white">Marca</font></th>
+      <th><font color="white">Modelo</font></th>
+      <th><font color="white">Año</font></th>
+      <th><font color="white">Precio</font></th>
+      <th><font color="white">Acciones</font></th>
     </tr>
   </thead>
   <tbody id="tbody"></tbody>
 </table>
-<p id="vacia">No hay vehículos registrados.</p>
+<p id="vacia"><i>No hay vehiculos registrados.</i></p>
+</center>
 
 <script src="renderer.js"></script>
 </body>
-</html>
+</html>s
